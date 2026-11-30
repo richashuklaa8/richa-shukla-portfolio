@@ -1,0 +1,39 @@
+:root {
+  /* Deep atmospheric foundations */
+  --bg-obsidian: #06040b;
+  --bg-plum: #140b24;
+  --bg-cherry: #1d0b1a;
+  --bg-violet: #1b1035;
+  --bg-indigo: #0c0b22;
+  --bg-celestial-blue: #090d24;
+
+  /* Luminous material & light accents */
+  --accent-lavender: #c8b6ff;
+  --accent-lilac: #b9a4e8;
+  --accent-pearl: #f5effd;
+  --accent-rose: #f2bfd8;
+  --accent-silver: #e7dff0;
+  --accent-blush: #d99fb8;
+  --accent-moon: #faf7ff;
+  --accent-holo: #d89ef4;
+  --accent-champagne: #f4d8b8;
+
+  /* Surfaces & metallic hairlines */
+  --surface-glass: rgba(16, 11, 29, 0.58);
+  --surface-glass-strong: rgba(12, 8, 24, 0.78);
+  --border-metallic: rgba(231, 223, 240, 0.16);
+  --border-metallic-hover: rgba(242, 191, 216, 0.45);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, monospace;
+
+  /* Text hierarchy */
+  --text-primary: #f5effd;
+  --text-secondary: #cbc1de;
+  --text-muted: #988db3;
+
+  --ease-celestial: cubic-bezier(0.22, 1, 0.36, 1);
+}
